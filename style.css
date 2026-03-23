@@ -1,0 +1,50 @@
+body{
+    text-align: justify;
+    width: auto;
+    height: auto;
+    .header{
+        background-color: rgb(68, 75, 75);
+        color: white;
+        text-align: center;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    .link{
+        background-color: rgb(77, 76, 76);
+    }
+    .hok{
+        color: green;
+        text-decoration: none;
+    }
+    .hokkaido{
+         text-align: center;
+        border: solid lightgrey 1px;
+        border-radius: 10px , 10px, 10px, 10px;
+        margin: 20px;
+        padding: 5px;
+    }
+    .hon{
+        color: green;
+        text-decoration: none;
+    }
+    .honisu{
+        text-align: center;
+        border: solid lightgrey 1px;
+        border-radius: 10px , 10px, 10px, 10px;
+        margin: 20px;
+        padding: 5px;
+    }
+    .img1{
+        width:600px ;
+        height: 300px;
+        border-radius: 10px;
+       
+    }
+    .img2{
+        width: 600px;
+        height: 300px;
+        border-radius: 10px;
+    }
+}
